@@ -22,7 +22,7 @@ The following **optional** features are implemented:
 
 ## Video Walkthrough
 
-<img width="800" height="450" alt="bitfit1" src="https://github.com/user-attachments/assets/392426b7-44c8-401a-83d3-f21289c60273" />
+<img width="1280" height="720" alt="2026-04-2717-50-16-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/a4d82816-51c7-4ce2-8438-0af07dd9266a" />
 
 
 ## License
